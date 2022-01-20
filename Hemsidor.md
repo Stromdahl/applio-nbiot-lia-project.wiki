@@ -2,7 +2,8 @@
 Dragino Wiki - CoAP: https://wiki.dragino.com/index.php?title=Set_up_CoAP_Server
 
 ### Probuff
-Google explaination: https://developers.google.com/protocol-buffers/docs/encoding
+Google Encoding Docs: https://developers.google.com/protocol-buffers/docs/encoding
+
 
 ### Efento
 Python server python integration <https://getefento.com/library/efento-nb-iot-sensors-integration-with-a-python-coap-server/> <br>
