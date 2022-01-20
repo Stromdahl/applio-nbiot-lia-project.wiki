@@ -7,8 +7,8 @@ Google Probuff Language <Guide: https://developers.google.com/protocol-buffers/d
 
 
 ### Efento
-Python server python integration <https://getefento.com/library/efento-nb-iot-sensors-integration-with-a-python-coap-server/> <br>
-CoAP loader integration <https://getefento.com/library/efento-nbiot-sensors-coap-loader-integration/>
+Python server python integration <https://getefento.com/library/efento-nb-iot-sensors-integration-with-a-python-coap-server/><br>
+CoAP loader integration <https://getefento.com/library/efento-nbiot-sensors-coap-loader-integration/><br>
 
 
 ### Eclipse foundation
