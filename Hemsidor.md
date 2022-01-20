@@ -1,4 +1,4 @@
-### CoAP
+### C*o*A*P
 Dragino Wiki - CoAP: https://wiki.dragino.com/index.php?title=Set_up_CoAP_Server
 
 ### Probuff
