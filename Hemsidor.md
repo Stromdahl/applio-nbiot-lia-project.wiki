@@ -3,6 +3,7 @@ Dragino Wiki - CoAP: https://wiki.dragino.com/index.php?title=Set_up_CoAP_Server
 
 ### Probuff
 Google Encoding Docs: https://developers.google.com/protocol-buffers/docs/encoding
+Google Probuff Language Guide: https://developers.google.com/protocol-buffers/docs/overview
 
 
 ### Efento
