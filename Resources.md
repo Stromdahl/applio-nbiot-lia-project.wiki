@@ -9,7 +9,8 @@ Google Probuff Java-Tutorial: https://developers.google.com/protocol-buffers/doc
 
 ### Efento
 Python server python integration https://getefento.com/library/efento-nb-iot-sensors-integration-with-a-python-coap-server <br>
-CoAP loader integration <https://getefento.com/library/efento-nbiot-sensors-coap-loader-integration/> 
+CoAP loader integration <https://getefento.com/library/efento-nbiot-sensors-coap-loader-integration/> <br>
+Efento NB IoT user man: <https://getefento.com/wp-content/uploads/2021/12/2021-12-14-Efento-NB-IoT-wireless-logger-user-manual.pdf>
 
 
 ### Eclipse foundation
