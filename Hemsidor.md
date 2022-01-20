@@ -3,3 +3,6 @@ www.test.com
 ### Efento
 Python server python integration <https://getefento.com/library/efento-nb-iot-sensors-integration-with-a-python-coap-server/> <br>
 CoAP loader integration <https://getefento.com/library/efento-nbiot-sensors-coap-loader-integration/>
+
+### Eclipse foundation
+Hands-on with CoAP <https://docs.google.com/presentation/d/1dDZ7VTdjBZxnqcIt6qoX742d6dHbzap-D_H8Frf3LRE/edit#slide=id.g34f4d4919_08> <br>
